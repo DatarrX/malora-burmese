@@ -1,0 +1,154 @@
+{
+  "model_type": "qwen",
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "adapter": "lora",
+  "target_suffixes": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "r": 16,
+  "d_state": 0,
+  "d_conv": 0,
+  "max_steps": 1600,
+  "param_info": {
+    "replaced_layers": 112,
+    "trainable_params": 4358144,
+    "total_params": 1548072448,
+    "trainable_pct": 0.2815
+  },
+  "train_time_min": 86.68,
+  "peak_vram_gb": 7.07,
+  "metrics": {
+    "overall": {
+      "nll": 0.8427,
+      "ppl": 2.323,
+      "bpb": 0.6443,
+      "bps": 5.8054,
+      "truncated_sentences": 0
+    },
+    "fertility_buckets": {
+      "low": {
+        "mean_fertility": 4.266,
+        "bpb": 0.6231,
+        "bps": 5.0057,
+        "ppl": 2.261
+      },
+      "mid": {
+        "mean_fertility": 4.781,
+        "bpb": 0.6626,
+        "bps": 5.9751,
+        "ppl": 2.388
+      },
+      "high": {
+        "mean_fertility": 5.376,
+        "bpb": 0.6412,
+        "bps": 6.3814,
+        "ppl": 2.302
+      }
+    }
+  },
+  "train_loss_log": [
+    {
+      "step": 1,
+      "loss": 1.2229
+    },
+    {
+      "step": 100,
+      "loss": 1.0627
+    },
+    {
+      "step": 200,
+      "loss": 0.9114
+    },
+    {
+      "step": 300,
+      "loss": 0.9501
+    },
+    {
+      "step": 400,
+      "loss": 0.8969
+    },
+    {
+      "step": 500,
+      "loss": 0.8427
+    },
+    {
+      "step": 600,
+      "loss": 0.9582
+    },
+    {
+      "step": 700,
+      "loss": 0.9068
+    },
+    {
+      "step": 800,
+      "loss": 0.8463
+    },
+    {
+      "step": 900,
+      "loss": 0.9407
+    },
+    {
+      "step": 1000,
+      "loss": 0.879
+    },
+    {
+      "step": 1100,
+      "loss": 0.9265
+    },
+    {
+      "step": 1200,
+      "loss": 0.955
+    },
+    {
+      "step": 1300,
+      "loss": 0.9001
+    },
+    {
+      "step": 1400,
+      "loss": 0.9585
+    },
+    {
+      "step": 1500,
+      "loss": 0.9347
+    },
+    {
+      "step": 1600,
+      "loss": 0.8983
+    }
+  ],
+  "val_log": [
+    {
+      "step": 400,
+      "overall": {
+        "nll": 0.9174,
+        "ppl": 2.503,
+        "bpb": 0.7023,
+        "bps": 6.3328,
+        "truncated_sentences": 0
+      }
+    },
+    {
+      "step": 800,
+      "overall": {
+        "nll": 0.8752,
+        "ppl": 2.399,
+        "bpb": 0.67,
+        "bps": 6.0417,
+        "truncated_sentences": 0
+      }
+    },
+    {
+      "step": 1200,
+      "overall": {
+        "nll": 0.851,
+        "ppl": 2.342,
+        "bpb": 0.6515,
+        "bps": 5.875,
+        "truncated_sentences": 0
+      }
+    }
+  ]
+}

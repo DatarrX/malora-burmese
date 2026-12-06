@@ -1,0 +1,47 @@
+{
+  "model_type": "xlmr",
+  "model_id": "FacebookAI/xlm-roberta-base",
+  "adapter": "none",
+  "target_suffixes": [
+    "attention.self.query",
+    "attention.self.key",
+    "attention.self.value",
+    "attention.output.dense"
+  ],
+  "r": 16,
+  "d_state": 0,
+  "d_conv": 0,
+  "max_steps": 0,
+  "param_info": {},
+  "train_time_min": 0.0,
+  "peak_vram_gb": 0.0,
+  "metrics": {
+    "overall": {
+      "masked_nll": 2.2747,
+      "masked_ppl": 9.725,
+      "masked_acc": 0.5128
+    },
+    "fertility_buckets": {
+      "low": {
+        "mean_fertility": 0.919,
+        "masked_nll": 2.1536,
+        "masked_ppl": 8.616,
+        "masked_acc": 0.5258
+      },
+      "mid": {
+        "mean_fertility": 1.083,
+        "masked_nll": 2.2969,
+        "masked_ppl": 9.943,
+        "masked_acc": 0.5122
+      },
+      "high": {
+        "mean_fertility": 1.25,
+        "masked_nll": 2.3496,
+        "masked_ppl": 10.481,
+        "masked_acc": 0.5029
+      }
+    }
+  },
+  "train_loss_log": [],
+  "val_log": []
+}

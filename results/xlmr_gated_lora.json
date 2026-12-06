@@ -1,0 +1,146 @@
+{
+  "model_type": "xlmr",
+  "model_id": "FacebookAI/xlm-roberta-base",
+  "adapter": "gated_lora",
+  "target_suffixes": [
+    "attention.self.query",
+    "attention.self.key",
+    "attention.self.value",
+    "attention.output.dense"
+  ],
+  "r": 16,
+  "d_state": 0,
+  "d_conv": 0,
+  "max_steps": 1600,
+  "param_info": {
+    "replaced_layers": 48,
+    "trainable_params": 1231104,
+    "total_params": 279526290,
+    "trainable_pct": 0.4404
+  },
+  "train_time_min": 18.26,
+  "peak_vram_gb": 7.88,
+  "metrics": {
+    "overall": {
+      "masked_nll": 2.0042,
+      "masked_ppl": 7.42,
+      "masked_acc": 0.5566
+    },
+    "fertility_buckets": {
+      "low": {
+        "mean_fertility": 0.919,
+        "masked_nll": 1.9947,
+        "masked_ppl": 7.35,
+        "masked_acc": 0.5517
+      },
+      "mid": {
+        "mean_fertility": 1.083,
+        "masked_nll": 2.0115,
+        "masked_ppl": 7.474,
+        "masked_acc": 0.5549
+      },
+      "high": {
+        "mean_fertility": 1.25,
+        "masked_nll": 2.0045,
+        "masked_ppl": 7.422,
+        "masked_acc": 0.5624
+      }
+    }
+  },
+  "train_loss_log": [
+    {
+      "step": 1,
+      "loss": 2.7358
+    },
+    {
+      "step": 100,
+      "loss": 2.2549
+    },
+    {
+      "step": 200,
+      "loss": 2.206
+    },
+    {
+      "step": 300,
+      "loss": 2.105
+    },
+    {
+      "step": 400,
+      "loss": 2.0651
+    },
+    {
+      "step": 500,
+      "loss": 1.9901
+    },
+    {
+      "step": 600,
+      "loss": 2.1054
+    },
+    {
+      "step": 700,
+      "loss": 2.0031
+    },
+    {
+      "step": 800,
+      "loss": 1.8298
+    },
+    {
+      "step": 900,
+      "loss": 1.9824
+    },
+    {
+      "step": 1000,
+      "loss": 1.9126
+    },
+    {
+      "step": 1100,
+      "loss": 2.0418
+    },
+    {
+      "step": 1200,
+      "loss": 2.0034
+    },
+    {
+      "step": 1300,
+      "loss": 1.7906
+    },
+    {
+      "step": 1400,
+      "loss": 2.1218
+    },
+    {
+      "step": 1500,
+      "loss": 1.9507
+    },
+    {
+      "step": 1600,
+      "loss": 1.9595
+    }
+  ],
+  "val_log": [
+    {
+      "step": 400,
+      "overall": {
+        "masked_nll": 2.054,
+        "masked_ppl": 7.799,
+        "masked_acc": 0.5586
+      }
+    },
+    {
+      "step": 800,
+      "overall": {
+        "masked_nll": 2.024,
+        "masked_ppl": 7.568,
+        "masked_acc": 0.5589
+      }
+    },
+    {
+      "step": 1200,
+      "overall": {
+        "masked_nll": 1.9894,
+        "masked_ppl": 7.311,
+        "masked_acc": 0.5644
+      }
+    }
+  ]
+}

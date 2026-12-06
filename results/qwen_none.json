@@ -1,0 +1,49 @@
+{
+  "model_type": "qwen",
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "adapter": "none",
+  "target_suffixes": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "r": 16,
+  "d_state": 0,
+  "d_conv": 0,
+  "max_steps": 0,
+  "param_info": {},
+  "train_time_min": 0.0,
+  "peak_vram_gb": 0.0,
+  "metrics": {
+    "overall": {
+      "nll": 1.0874,
+      "ppl": 2.966,
+      "bpb": 0.8314,
+      "bps": 7.4913,
+      "truncated_sentences": 0
+    },
+    "fertility_buckets": {
+      "low": {
+        "mean_fertility": 4.266,
+        "bpb": 0.8775,
+        "bps": 7.0496,
+        "ppl": 3.154
+      },
+      "mid": {
+        "mean_fertility": 4.781,
+        "bpb": 0.8343,
+        "bps": 7.5236,
+        "ppl": 2.993
+      },
+      "high": {
+        "mean_fertility": 5.376,
+        "bpb": 0.792,
+        "bps": 7.8821,
+        "ppl": 2.801
+      }
+    }
+  },
+  "train_loss_log": [],
+  "val_log": []
+}

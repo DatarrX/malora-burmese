@@ -1,0 +1,7 @@
+model,adapter,syllable_start_nll,intra_syllable_nll,start_tokens,intra_tokens
+Qwen2.5-1.5B,lora,2.2986,0.4613,63528,235546
+Qwen2.5-1.5B,gated_lora,2.2778,0.4548,63528,235546
+Qwen2.5-1.5B,malora,2.2801,0.4534,63528,235546
+XLM-R-base,lora,2.0356,2.0437,8138,2417
+XLM-R-base,gated_lora,2.0306,2.0424,8138,2417
+XLM-R-base,malora,2.025,2.0303,8138,2417
